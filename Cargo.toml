@@ -9,4 +9,6 @@ description = "Slice 1 of a Horizon port of Screenshot Viewer: the gallery model
 [lib]
 path = "src/lib.rs"
 
-[workspace]
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+

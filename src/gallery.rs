@@ -157,7 +157,7 @@ mod tests {
     }
 
     #[test]
-    fn empty_gallery_has_one_page_and_nothing_selected() {
+    fn empty_gallery_has_no_pages_and_nothing_selected() {
         let g = Gallery::new(vec![], &Settings::default());
         assert_eq!(g.page_count(&Settings::default()), 0);
         assert!(g.page_shots(&Settings::default()).is_empty());
